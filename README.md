@@ -1,0 +1,1 @@
+This project is my try in implementing different methods of matrix multiplication in cuda and c/c++. The `main.cu` file contains 2 custom kernels with naive implementation and 2d blocktiling. It performs speed comparison by using 2 custom kernels and cublass implementation. It also compares the results to cublass to check if they are correct.
